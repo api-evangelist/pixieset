@@ -142,6 +142,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://pixieset.com)
 - [Documentation](https://help.pixieset.com/hc/en-us)
+- [Pricing](https://pixieset.com/pricing/)
+- [Support](https://help.pixieset.com)
 - [Blog](https://blog.pixieset.com/)
 - [Trust centre](https://trust.pixieset.com/)
 - [Terms of service](https://pixieset.com/terms/)
